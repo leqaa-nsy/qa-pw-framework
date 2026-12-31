@@ -1,6 +1,6 @@
 # QA Playwright Framework (`qa-pw-framework`)
 
-End-to-end automated testing framework built with **Playwright (TypeScript)** targeting a demo e-commerce web application (`app/`). The suite validates functional flows, REST APIs, responsive mobile viewports, accessibility, performance under load, and basic access-control security (IDOR)—with automated CI/CD execution via **GitHub Actions**.
+End-to-end automated testing framework built with **Playwright (TypeScript)** targeting a demo e-commerce web application (`app/`). The suite validates functional flows, REST APIs, responsive mobile viewports, accessibility, performance under load, and basic access-control security (IDOR)-with automated CI/CD execution via **GitHub Actions**.
 
 ## Key Features
 - **Cross-Browser & Responsive Web Testing:** Runs across Chromium, Firefox, WebKit, and a simulated Pixel 7 mobile viewport (layout, touch, and user-agent checks).
